@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Словари HSK 3.0 — NihaoNow Academy</title>
+  <meta name="description" content="Бесплатные словари китайского языка по HSK 3.0 с переводом на русский. Выберите свой уровень и получите PDF.">
+  <meta name="theme-color" content="#111110"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css?v=20261204"><link rel="stylesheet" href="/dictionary/dictionary.css">
+  <script src="/dictionary/dictionary.js" defer></script>
+</head>
+<body class="dict-page">
+  <header class="header dict-header">
+    <a class="brand" href="/" aria-label="NihaoNow — на главную"><span class="school-logo"><span class="school-wordmark"><span>Nihao</span><span>Now</span><i aria-hidden="true">.</i></span><span class="school-caption">ШКОЛА КИТАЙСКОГО ЯЗЫКА</span></span></a>
+    <a class="dict-back" href="/">← На главную</a>
+  </header>
+  <main class="dict-main">
+    <section class="dict-intro" aria-labelledby="page-title">
+      <p class="dict-eyebrow"><span class="dict-dot"></span> БЕСПЛАТНЫЕ МАТЕРИАЛЫ · 01</p>
+      <h1 id="page-title">Словари<br><em>HSK&nbsp;3.0</em></h1>
+      <p class="dict-lead">Китайские слова и выражения с переводом на русский по новой программе HSK.</p>
+      <div class="dict-book" aria-hidden="true">
+        <div class="dict-book-back"></div><div class="dict-book-cover"><div class="dict-edition">NIHAONOW<br>ACADEMY</div><div class="dict-book-title">HSK <em>3.0</em></div><div class="dict-book-hanzi" lang="zh-Hans">汉语<br>词汇</div><div class="dict-book-bottom">ПОДГОТОВКА К HSK <span>01 — 06</span></div></div>
+      </div>
+      <ul class="dict-benefits"><li>01 / Уровни HSK 1–6</li><li>02 / PDF в удобном формате</li><li>03 / Ссылка сразу после анкеты</li></ul>
+    </section>
+    <section class="dict-panel" aria-labelledby="form-title">
+      <div class="dict-panel-head"><p class="dict-section-label">ВАШ СЛОВАРЬ</p><h2 id="form-title">Получить PDF</h2><p>Выберите нужный уровень и заполните короткую анкету.</p></div>
+      <form id="dictionary-form" method="post" action="https://kavalchuk-chinese.kavalchuk.workers.dev/api/dictionary">
+        <fieldset class="dict-fieldset"><legend>01. Какой словарь вам нужен? <span class="required" aria-hidden="true">*</span></legend>
+          <div class="dict-levels">
+            <label class="dict-level"><input type="radio" name="dictionary_level" value="1" required><span><b>HSK 1</b><i>01</i></span></label>
+            <label class="dict-level"><input type="radio" name="dictionary_level" value="2"><span><b>HSK 2</b><i>02</i></span></label>
+            <label class="dict-level"><input type="radio" name="dictionary_level" value="3"><span><b>HSK 3</b><i>03</i></span></label>
+            <label class="dict-level"><input type="radio" name="dictionary_level" value="4"><span><b>HSK 4</b><i>04</i></span></label>
+            <label class="dict-level"><input type="radio" name="dictionary_level" value="5"><span><b>HSK 5</b><i>05</i></span></label>
+            <label class="dict-level"><input type="radio" name="dictionary_level" value="6"><span><b>HSK 6</b><i>06</i></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="dict-fieldset dict-contact"><legend>02. Как с вами связаться? <span class="required" aria-hidden="true">*</span></legend>
+          <div class="dict-form-grid"><label>Ваше имя <input type="text" name="name" autocomplete="given-name" placeholder="Например, Анна" required maxlength="80"></label><label>Где вам удобнее? <select name="contact_type" id="contact-type" required><option value="instagram">Instagram</option><option value="telegram">Telegram</option></select></label></div>
+          <label>Ваш ник <input type="text" name="contact" id="contact-value" maxlength="70" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="@username" required aria-describedby="contact-hint"></label><p class="dict-field-hint" id="contact-hint">Ник или ссылка на профиль Instagram.</p>
+        </fieldset>
+        <fieldset class="dict-fieldset"><legend>03. Немного о вашем китайском</legend>
+          <div class="dict-form-grid"><label>Ваш уровень сейчас <select name="current_level" required><option value="">Выберите уровень</option><option value="zero">Начинаю с нуля</option><option value="hsk1">Примерно HSK 1</option><option value="hsk2">Примерно HSK 2</option><option value="hsk3">Примерно HSK 3</option><option value="hsk4">Примерно HSK 4</option><option value="hsk5">Примерно HSK 5</option><option value="hsk6plus">HSK 6 и выше</option><option value="unknown">Пока не знаю</option></select></label><label>Для чего учите язык? <select name="goal"><option value="">Необязательно</option><option value="studies">Учёба</option><option value="china">Поступление / учёба в Китае</option><option value="work">Работа</option><option value="exam">Экзамен HSK</option><option value="travel">Путешествия</option><option value="other">Для себя / другое</option></select></label></div>
+        </fieldset>
+        <div class="dict-consents"><label><input type="checkbox" name="privacy" value="1" required><span>Я ознакомился(-ась) с <a href="/privacy/" target="_blank" rel="noopener">политикой конфиденциальности</a> и согласен(-на) на обработку данных для получения словаря. <span class="required" aria-hidden="true">*</span></span></label><label><input type="checkbox" name="lesson_interest" value="1"><span>Мне также интересно узнать о занятиях китайским, можно связаться со мной по указанному контакту.</span></label></div>
+        <div class="dict-honey" aria-hidden="true"><label>Не заполняйте <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+        <p id="dictionary-status" class="dict-status" role="status" aria-live="polite"></p>
+        <button type="submit" class="dict-submit button pink">Получить словарь <span aria-hidden="true">↗</span></button>
+        <p class="dict-note">Бесплатно. Занятия покупать не нужно.</p>
+      </form>
+      <section id="dictionary-success" class="dict-success" hidden tabindex="-1" aria-labelledby="success-title">
+        <div class="dict-check" aria-hidden="true">✓</div><p class="dict-section-label">МАТЕРИАЛ ГОТОВ</p><h2 id="success-title">Ваш словарь<br><em id="selected-level">HSK</em> готов.</h2><p>Нажмите ниже, чтобы сразу открыть PDF. Сохраните его себе — ссылка останется доступной после этого шага.</p>
+        <a id="dictionary-pdf" class="dict-submit button pink" href="#" target="_blank" rel="noopener">Открыть PDF <span aria-hidden="true">↗</span></a><p class="dict-note">PDF откроется в новой вкладке Google Drive.</p>
+        <button id="dictionary-new" class="dict-text-button" type="button">Выбрать другой уровень</button>
+      </section>
+    </section>
+  </main>
+  <footer class="dict-footer"><span>© NihaoNow Academy</span><a href="/privacy/">Политика конфиденциальности</a></footer>
+</body>
+</html>
